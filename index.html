@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaker Cleaner Sound: Free Water Eject Tone and Online Speaker Cleaner</title>
+<meta name="description" content="Does a water eject tone really work? Learn how speaker cleaner sound works, the best frequency (165 Hz), and try the free browser tools for iPhone and Android.">
+<meta name="theme-color" content="#06343C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Speaker Cleaner">
+<meta property="og:title" content="Speaker Cleaner Sound: Free Water Eject Tone and Online Speaker Cleaner">
+<meta property="og:description" content="Free browser tools that use sound to help clear light water and dust from phone speakers. No app, no sign-up.">
+<meta property="og:image" content="https://getspeakercleaner.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is speaker cleaner sound?","acceptedAnswer":{"@type":"Answer","text":"Speaker cleaner sound is an audio tone or sweep played through a speaker to help move light moisture or loose debris. Results vary by device, and sound cannot repair a damaged speaker or remove compacted dirt."}},
+{"@type":"Question","name":"What frequency removes water from a phone speaker?","acceptedAnswer":{"@type":"Answer","text":"165 Hz is a common starting point, and it can be adjusted between 80 and 400 Hz."}},
+{"@type":"Question","name":"How long does it take to get water out of a speaker?","acceptedAnswer":{"@type":"Answer","text":"Usually one 60-second round. Run two or three rounds if the phone was fully submerged."}}
+]}
+</script>
+<style>
+:root{
+  --teal:#06343C; --teal-2:#0B4A55; --aqua:#38D0E0; --aqua-ink:#087989;
+  --mist:#EEF6F6; --paper:#FFFFFF; --ink:#12272B; --muted:#51666A; --line:#D3E3E4; --warn:#F2C14E;
+  --bg:var(--mist); --card:var(--paper); --text:var(--ink); --sub:var(--muted); --rule:var(--line); --link:var(--aqua-ink);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#071E23; --card:#0C2B31; --text:#E6F2F3; --sub:#9DB5B8; --rule:#1C4147; --link:#5FDAE8}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Avenir Next","Segoe UI Variable","Segoe UI",system-ui,-apple-system,sans-serif}
+a{color:var(--link)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--aqua);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,3.2vw,2.1rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em;max-width:68ch}
+
+/* header + hero */
+.top{background:var(--teal);color:#EAF7F8}
+.nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{font-weight:800;letter-spacing:-.01em;color:#fff;text-decoration:none;font-size:1.1rem}
+.nav ul{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none;margin:0;padding:0}
+.nav a:not(.brand){color:#BFE3E7;text-decoration:none;font-size:.95rem}
+.nav a:not(.brand):hover{color:#fff;text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:48px 0 76px}
+.hero h1{font-size:clamp(2.2rem,5.4vw,3.8rem);letter-spacing:-.035em;color:#fff;margin-bottom:.4em}
+.hero p{color:#CFE9EC;font-size:1.12rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem}
+.btn.primary{background:var(--aqua);color:#032A31}
+.btn.primary:hover{background:#6BE0EC}
+.btn.ghost{border:2px solid #4B8A93;color:#fff}
+.btn.ghost:hover{border-color:#fff}
+
+/* the memorable thing: speaker grille with pulsing rings */
+.grille{position:relative;width:min(100%,340px);aspect-ratio:1;margin:0 auto;border-radius:50%;
+  background:radial-gradient(circle,#0B4A55 0 62%,#08414B 62% 100%);box-shadow:inset 0 0 0 6px #0E5A67}
+.grille::before{content:"";position:absolute;inset:11%;border-radius:50%;
+  background-image:radial-gradient(#38D0E0 22%,transparent 24%);background-size:20px 20px;opacity:.55;
+  -webkit-mask:radial-gradient(circle,#000 62%,transparent 64%);mask:radial-gradient(circle,#000 62%,transparent 64%)}
+.ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--aqua);opacity:0;animation:pulse 3.6s ease-out infinite}
+.ring:nth-child(2){animation-delay:1.2s}.ring:nth-child(3){animation-delay:2.4s}
+@keyframes pulse{0%{transform:scale(.7);opacity:.7}100%{transform:scale(1.3);opacity:0}}
+.hz{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#fff}
+.hz b{font-size:clamp(2.6rem,7vw,3.6rem);letter-spacing:-.04em;line-height:1;background:#06343C;padding:4px 14px;border-radius:14px}
+.hz span{margin-top:8px;font-size:.9rem;color:#BFE3E7}
+@media (prefers-reduced-motion:reduce){.ring{animation:none;opacity:.25;transform:scale(1)}.ring:nth-child(2){transform:scale(1.12)}.ring:nth-child(3){transform:scale(1.24)}html{scroll-behavior:auto}}
+
+/* sections */
+section{padding:64px 0 0}
+.lead{color:var(--sub)}
+.answer{margin-top:-38px;position:relative;background:var(--card);border:1px solid var(--rule);border-left:6px solid var(--aqua);border-radius:12px;padding:22px 26px;box-shadow:0 10px 30px rgba(3,42,49,.12)}
+.answer p{margin:0;max-width:none}
+
+/* tool cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:18px;margin-top:26px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:24px;text-decoration:none;color:var(--text)}
+.card:hover{border-color:var(--aqua);transform:translateY(-2px);transition:transform .15s,border-color .15s}
+.card h3{color:var(--text)}
+.card p{color:var(--sub);font-size:.97rem;flex:1}
+.card .go{font-weight:700;color:var(--link)}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--teal);color:var(--aqua);display:grid;place-items:center;font-weight:800;margin-bottom:14px;font-size:.95rem}
+.card.main{background:var(--teal);border-color:var(--teal-2);color:#EAF7F8}
+.card.main h3{color:#fff}.card.main p{color:#BFE3E7}.card.main .go{color:var(--aqua)}
+.card.main .ico{background:var(--aqua);color:#032A31}
+
+/* steps */
+.steps{counter-reset:s;list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:16px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 20px}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--aqua);display:grid;place-items:center;font-weight:800}
+.steps b{display:block}
+.steps span{color:var(--sub);font-size:.97rem}
+
+/* modes table */
+.tablewrap{overflow-x:auto;margin-top:22px;border:1px solid var(--rule);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.97rem}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{background:var(--teal);color:#fff;font-weight:700}
+tr:last-child td{border-bottom:0}
+
+/* limits */
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:24px}
+.trio div{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:20px;border-top-width:5px}
+.trio .yes{border-top-color:#2DB67D}.trio .part{border-top-color:var(--warn)}.trio .no{border-top-color:#E0566B}
+.trio p{color:var(--sub);font-size:.97rem;margin:0}
+.avoid{margin-top:22px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:18px 22px}
+.avoid ul{margin:.4em 0 0;padding-left:1.2em;color:var(--sub)}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 20px;margin-top:12px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:.7em 0 0;color:var(--sub)}
+
+/* footer */
+footer{margin-top:76px;background:var(--teal);color:#BFE3E7;padding:44px 0 32px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+footer h3{color:#fff;font-size:1rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:.35em 0}
+footer a{color:#BFE3E7}footer a:hover{color:#fff}
+footer small{display:block;margin-top:30px;color:#8DB4B9}
+
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding:30px 0 70px}.grille{order:-1;width:min(70%,260px)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="https://getspeakercleaner.com/" rel="noopener">Speaker Cleaner</a>
+      <ul>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#how">How to use</a></li>
+        <li><a href="#modes">Modes</a></li>
+        <li><a href="#limits">Limits</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="https://getspeakercleaner.com/about" rel="noopener">About</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Speaker cleaner sound: does a water eject tone really work?</h1>
+        <p>Often, for light problems. A tone around 165 Hz can help push splashes of water and loose dust out of a phone speaker grille. These free tools run in your browser, with no app and no sign-up.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://getspeakercleaner.com/" rel="noopener">Open the speaker cleaner</a>
+          <a class="btn ghost" href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">Try water eject sound</a>
+        </div>
+      </div>
+      <div class="grille" role="img" aria-label="Speaker grille with sound rings pulsing at 165 hertz">
+        <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+        <div class="hz"><b>165 Hz</b><span>default water tone</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="answer">
+    <p><strong>Short answer:</strong> a speaker cleaner sound is a tone or sweep played through your speaker to move light moisture or loose debris. It often clears a splash in one 60-second round. It can’t fix salt-water corrosion, a long dunk, or a damaged speaker.</p>
+  </div>
+
+  <section id="tools">
+    <h2>Free speaker tools</h2>
+    <p class="lead">Every tool works on mobile and desktop. Audio is generated in your browser, and nothing is uploaded or stored.</p>
+    <div class="cards">
+      <a class="card main" href="https://getspeakercleaner.com/" rel="noopener">
+        <div class="ico">SC</div>
+        <h3>Speaker Cleaner</h3>
+        <p>The main tool. Water, dust and deep clean modes plus a built-in speaker test.</p>
+        <span class="go">Open speaker cleaner</span>
+      </a>
+      <a class="card" href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">
+        <div class="ico">Hz</div>
+        <h3>Water Eject Sound</h3>
+        <p>A low tone for fresh splashes, with the pitch adjustable from 80 to 400 Hz.</p>
+        <span class="go">Open water eject tool</span>
+      </a>
+      <a class="card" href="https://getspeakercleaner.com/speaker-test/" rel="noopener">
+        <div class="ico">LR</div>
+        <h3>Speaker Test</h3>
+        <p>1 kHz beeps on the left, right or both sides. Find a faulty speaker or check your result.</p>
+        <span class="go">Open speaker test</span>
+      </a>
+      <a class="card" href="https://getspeakercleaner.com/iphone-speaker-cleaner/" rel="noopener">
+        <div class="ico">iOS</div>
+        <h3>iPhone Speaker Cleaner</h3>
+        <p>Silent mode, which grille is the speaker, and how to hold your iPhone.</p>
+        <span class="go">Open iPhone guide</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How to use a speaker cleaner, step by step</h2>
+    <p class="lead">Two minutes done properly beats ten minutes done wrong.</p>
+    <ol class="steps">
+      <li><div><b>Dry the outside first</b><span>Wipe the phone with a dry cloth, especially around the grille and charging port.</span></div></li>
+      <li><div><b>Disconnect headphones and Bluetooth</b><span>Otherwise the tone plays there instead of through your phone speaker.</span></div></li>
+      <li><div><b>Raise the phone volume, keep it away from your ears</b><span>The tool’s slider sets the tone level. Your phone’s volume buttons set the power.</span></div></li>
+      <li><div><b>Hold it speaker-down over a tissue</b><span>Gravity helps droplets fall out of the grille.</span></div></li>
+      <li><div><b>Run a mode, then test</b><span>Start with water mode, wipe the grille, then use the <a href="https://getspeakercleaner.com/speaker-test/" rel="noopener">speaker test</a>. Run up to three rounds before trying dust or deep clean.</span></div></li>
+    </ol>
+    <p style="margin-top:18px"><strong>If the phone was fully submerged:</strong> don’t charge it or plug anything into the port until it’s completely dry. That takes at least five hours, and longer in humid weather.</p>
+  </section>
+
+  <section id="modes">
+    <h2>Which speaker cleaner mode should you use?</h2>
+    <p class="lead">Pick by symptom, not by guesswork. Low pitches move a small speaker through a longer stroke, which can flick droplets out. A higher sweep may loosen light dust.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Mode</th><th>Use it when</th><th>Sound</th><th>Length</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">Water eject</a></td><td>Muffled right after rain, a pool, a sink or a spill</td><td>Steady 165 Hz, adjustable 80–400 Hz</td><td>60 s</td></tr>
+          <tr><td>Dust clean</td><td>Audio faded slowly over weeks, or the phone lives in a pocket or bag</td><td>Sweep, 200–1,500 Hz</td><td>90 s</td></tr>
+          <tr><td>Deep clean</td><td>Water and dust modes helped a little but not enough</td><td>Low pulses at 72/120 Hz plus vibration</td><td>60 s</td></tr>
+          <tr><td><a href="https://getspeakercleaner.com/speaker-test/" rel="noopener">Speaker test</a></td><td>Find a faulty side, or check the result</td><td>1 kHz beeps, left / right / both</td><td>10 s</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="limits">
+    <h2>When it works, and when it doesn’t</h2>
+    <p class="lead">Sound can help with surface water and light dust. It does nothing for a corroded speaker. Results depend on your phone and how much liquid got in.</p>
+    <div class="trio">
+      <div class="yes"><h3>Usually works</h3><p>Splashes, rain, brief moisture, and light dust from a pocket or bag. Often clears in one 60-second round.</p></div>
+      <div class="part"><h3>Partly works</h3><p>Short submersion. It can clear the grille, but water may be further in. Repeat rounds, then air-dry before charging.</p></div>
+      <div class="no"><h3>Won’t work</h3><p>Salt-water corrosion, a long dunk, a torn diaphragm, or no sound at all. These need a repair shop.</p></div>
+    </div>
+    <div class="avoid">
+      <strong>Avoid these</strong>
+      <ul>
+        <li>Using the tool while the phone is charging</li>
+        <li>Heat from a hair dryer, which can push moisture inward</li>
+        <li>Compressed air, pins or needles in the grille</li>
+        <li>Holding the volume at maximum for long sessions</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Questions people ask</h2>
+    <details><summary>What is speaker cleaner sound?</summary><p>An audio tone or sweep played through a speaker to help move light moisture or loose debris. Results vary by device, and sound can’t repair a damaged speaker or remove compacted dirt.</p></details>
+    <details><summary>What frequency removes water from a phone speaker?</summary><p>165 Hz is a common starting point, and you can adjust it between 80 and 400 Hz on the <a href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">water eject sound</a> page.</p></details>
+    <details><summary>How long does it take to get water out?</summary><p>Usually one 60-second round. Run two or three if the phone was fully submerged.</p></details>
+    <details><summary>Does it work on iPhone and Android?</summary><p>Yes, on any phone with a browser and a speaker. See the <a href="https://getspeakercleaner.com/iphone-speaker-cleaner/" rel="noopener">iPhone speaker cleaner guide</a> for device tips.</p></details>
+    <details><summary>Do I need to download an app?</summary><p>No. The speaker cleaner works in your browser, with no app and no account.</p></details>
+    <details><summary>Why does my speaker still sound muffled?</summary><p>The volume may be too low, there may be compacted lint instead of water, or the speaker may be damaged. Try dust mode, then deep clean.</p></details>
+    <details><summary>Is it safe for AirPods and earbuds?</summary><p>Yes, as long as you set the volume with the buds on a table, never in your ears.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Speaker Cleaner</h3>
+        <p>A free browser tool that uses sound to help clear water and dust from phone, tablet, laptop and earbud speakers.</p>
+      </div>
+      <div>
+        <h3>Tools</h3>
+        <ul>
+          <li><a href="https://getspeakercleaner.com/" rel="noopener">Speaker cleaner</a></li>
+          <li><a href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">Water eject sound</a></li>
+          <li><a href="https://getspeakercleaner.com/speaker-test/" rel="noopener">Speaker test</a></li>
+          <li><a href="https://getspeakercleaner.com/iphone-speaker-cleaner/" rel="noopener">iPhone speaker cleaner</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="https://getspeakercleaner.com/about" rel="noopener">About</a></li>
+          <li><a href="https://getspeakercleaner.com/contact" rel="noopener">Contact</a></li>
+          <li><a href="https://getspeakercleaner.com/privacy-policy" rel="noopener">Privacy</a></li>
+          <li><a href="https://getspeakercleaner.com/terms" rel="noopener">Terms</a></li>
+          <li><a href="https://getspeakercleaner.com/disclaimer" rel="noopener">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <small>© 2026 Speaker Cleaner. Audio is generated in your browser, and nothing is uploaded or stored. These tools can’t repair hardware damage.</small>
+  </div>
+</footer>
+
+</body>
+</html>
