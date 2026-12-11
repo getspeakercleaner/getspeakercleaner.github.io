@@ -1,24 +1,73 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Speaker Cleaner Sound: Free Water Eject Tone and Online Speaker Cleaner</title>
-<meta name="description" content="Does a water eject tone really work? Learn how speaker cleaner sound works, the best frequency (165 Hz), and try the free browser tools for iPhone and Android.">
+
+<title>Speaker Cleaner Sound, Bass Test & Free Water Eject Tool</title>
+
+<meta name="description" content="Clean your phone speaker, eject light water, and test your bass response online. Free browser tools for iPhone and Android. No app required.">
+
 <meta name="theme-color" content="#06343C">
+
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Speaker Cleaner">
-<meta property="og:title" content="Speaker Cleaner Sound: Free Water Eject Tone and Online Speaker Cleaner">
-<meta property="og:description" content="Free browser tools that use sound to help clear light water and dust from phone speakers. No app, no sign-up.">
+<meta property="og:title" content="Speaker Cleaner Sound, Bass Test & Free Water Eject Tool">
+<meta property="og:description" content="Free online speaker cleaning, water eject, speaker testing and bass testing tools. No app, no sign-up.">
 <meta property="og:image" content="https://getspeakercleaner.com/assets/og.png">
+
 <meta name="twitter:card" content="summary_large_image">
+
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"What is speaker cleaner sound?","acceptedAnswer":{"@type":"Answer","text":"Speaker cleaner sound is an audio tone or sweep played through a speaker to help move light moisture or loose debris. Results vary by device, and sound cannot repair a damaged speaker or remove compacted dirt."}},
-{"@type":"Question","name":"What frequency removes water from a phone speaker?","acceptedAnswer":{"@type":"Answer","text":"165 Hz is a common starting point, and it can be adjusted between 80 and 400 Hz."}},
-{"@type":"Question","name":"How long does it take to get water out of a speaker?","acceptedAnswer":{"@type":"Answer","text":"Usually one 60-second round. Run two or three rounds if the phone was fully submerged."}}
-]}
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is speaker cleaner sound?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Speaker cleaner sound is an audio tone or sweep played through a speaker to help move light moisture or loose debris. Results vary by device, and sound cannot repair a damaged speaker or remove compacted dirt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What frequency removes water from a phone speaker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "165 Hz is a common starting point, and it can be adjusted between 80 and 400 Hz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should I run a speaker cleaner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with one 60-second water eject session. If necessary, repeat it while keeping the volume at a comfortable level."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is an online bass test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An online bass test plays low-frequency audio through your speaker to help you evaluate its bass response."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I test my phone speaker bass online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can use the free online Bass Test tool at https://getspeakercleaner.com/bass-test/ to check your device's low-frequency audio response."
+      }
+    }
+  ]
+}
 </script>
+
 <style>
 :root{
   --teal:#06343C; --teal-2:#0B4A55; --aqua:#38D0E0; --aqua-ink:#087989;
@@ -56,7 +105,7 @@ p{margin:0 0 1em;max-width:68ch}
 .btn.ghost{border:2px solid #4B8A93;color:#fff}
 .btn.ghost:hover{border-color:#fff}
 
-/* the memorable thing: speaker grille with pulsing rings */
+/* speaker grille */
 .grille{position:relative;width:min(100%,340px);aspect-ratio:1;margin:0 auto;border-radius:50%;
   background:radial-gradient(circle,#0B4A55 0 62%,#08414B 62% 100%);box-shadow:inset 0 0 0 6px #0E5A67}
 .grille::before{content:"";position:absolute;inset:11%;border-radius:50%;
@@ -110,6 +159,30 @@ tr:last-child td{border-bottom:0}
 .avoid{margin-top:22px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:18px 22px}
 .avoid ul{margin:.4em 0 0;padding-left:1.2em;color:var(--sub)}
 
+/* bass test feature */
+.bass-feature{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:24px;
+  align-items:center;
+  margin-top:24px;
+  padding:28px;
+  background:var(--teal);
+  border-radius:16px;
+  color:#EAF7F8;
+}
+.bass-feature h3{color:#fff;font-size:1.4rem}
+.bass-feature p{color:#BFE3E7}
+.bass-feature .btn{background:var(--aqua);color:#032A31}
+.bass-feature .btn:hover{background:#6BE0EC}
+.bass-mark{
+  width:100px;height:100px;border-radius:50%;
+  border:2px solid var(--aqua);
+  display:grid;place-items:center;
+  color:var(--aqua);font-size:1.5rem;font-weight:800;
+  box-shadow:0 0 0 12px rgba(56,208,224,.08),0 0 0 24px rgba(56,208,224,.04);
+}
+
 /* faq */
 details{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 20px;margin-top:12px}
 summary{cursor:pointer;font-weight:700}
@@ -124,35 +197,51 @@ footer li{margin:.35em 0}
 footer a{color:#BFE3E7}footer a:hover{color:#fff}
 footer small{display:block;margin-top:30px;color:#8DB4B9}
 
-@media (max-width:760px){.hero{grid-template-columns:1fr;padding:30px 0 70px}.grille{order:-1;width:min(70%,260px)}}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding:30px 0 70px}
+  .grille{order:-1;width:min(70%,260px)}
+  .bass-feature{grid-template-columns:1fr}
+  .bass-mark{width:75px;height:75px;font-size:1.2rem}
+}
 </style>
 </head>
+
 <body>
 
 <header class="top">
   <div class="wrap">
     <nav class="nav" aria-label="Main">
-      <a class="brand" href="https://getspeakercleaner.com/" rel="noopener">Speaker Cleaner</a>
+      <a class="brand" href="https://getspeakercleaner.com/">Speaker Cleaner</a>
       <ul>
         <li><a href="#tools">Tools</a></li>
         <li><a href="#how">How to use</a></li>
         <li><a href="#modes">Modes</a></li>
+        <li><a href="#bass-test">Bass Test</a></li>
         <li><a href="#limits">Limits</a></li>
         <li><a href="#faq">FAQ</a></li>
-        <li><a href="https://getspeakercleaner.com/about" rel="noopener">About</a></li>
+        <li><a href="https://getspeakercleaner.com/about">About</a></li>
       </ul>
     </nav>
+
     <div class="hero">
       <div>
-        <h1>Speaker cleaner sound: does a water eject tone really work?</h1>
-        <p>Often, for light problems. A tone around 165 Hz can help push splashes of water and loose dust out of a phone speaker grille. These free tools run in your browser, with no app and no sign-up.</p>
+        <h1>Speaker Cleaner Sound: Clean, Test & Check Your Bass Online</h1>
+        <p>
+          Is your phone speaker muffled, weak, or producing distorted audio?
+          Explore free online tools to eject light moisture, clean loose dust,
+          test your speakers, and check bass response. No app or sign-up required.
+        </p>
         <div class="btns">
-          <a class="btn primary" href="https://getspeakercleaner.com/" rel="noopener">Open the speaker cleaner</a>
-          <a class="btn ghost" href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">Try water eject sound</a>
+          <a class="btn primary" href="https://getspeakercleaner.com/">Open Speaker Cleaner</a>
+          <a class="btn ghost" href="https://getspeakercleaner.com/bass-test/">Try Bass Test</a>
+          <a class="btn ghost" href="https://getspeakercleaner.com/water-eject-sound/">Water Eject Sound</a>
         </div>
       </div>
+
       <div class="grille" role="img" aria-label="Speaker grille with sound rings pulsing at 165 hertz">
-        <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+        <span class="ring"></span>
+        <span class="ring"></span>
+        <span class="ring"></span>
         <div class="hz"><b>165 Hz</b><span>default water tone</span></div>
       </div>
     </div>
@@ -160,131 +249,383 @@ footer small{display:block;margin-top:30px;color:#8DB4B9}
 </header>
 
 <main class="wrap">
+
   <div class="answer">
-    <p><strong>Short answer:</strong> a speaker cleaner sound is a tone or sweep played through your speaker to move light moisture or loose debris. It often clears a splash in one 60-second round. It can’t fix salt-water corrosion, a long dunk, or a damaged speaker.</p>
+    <p>
+      <strong>Short answer:</strong> A speaker cleaner sound is a tone or sweep
+      played through your speaker to help move light moisture or loose debris.
+      It may help with fresh splashes, but it cannot repair water damage,
+      corrosion, or a damaged speaker. You can also use our online speaker
+      and bass tests to investigate audio performance.
+    </p>
   </div>
 
   <section id="tools">
-    <h2>Free speaker tools</h2>
-    <p class="lead">Every tool works on mobile and desktop. Audio is generated in your browser, and nothing is uploaded or stored.</p>
+    <h2>Explore Our Free Online Speaker Tools</h2>
+    <p class="lead">
+      Choose the tool that matches your problem. All tools work directly in
+      your browser on compatible mobile and desktop devices.
+    </p>
+
     <div class="cards">
-      <a class="card main" href="https://getspeakercleaner.com/" rel="noopener">
+
+      <a class="card main" href="https://getspeakercleaner.com/">
         <div class="ico">SC</div>
         <h3>Speaker Cleaner</h3>
-        <p>The main tool. Water, dust and deep clean modes plus a built-in speaker test.</p>
-        <span class="go">Open speaker cleaner</span>
+        <p>Clean light moisture and loose dust with water, dust, and deep-clean modes.</p>
+        <span class="go">Open Speaker Cleaner →</span>
       </a>
-      <a class="card" href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">
+
+      <a class="card" href="https://getspeakercleaner.com/water-eject-sound/">
         <div class="ico">Hz</div>
         <h3>Water Eject Sound</h3>
-        <p>A low tone for fresh splashes, with the pitch adjustable from 80 to 400 Hz.</p>
-        <span class="go">Open water eject tool</span>
+        <p>Play a low-frequency tone designed to help move light moisture from your speaker grille.</p>
+        <span class="go">Try Water Eject →</span>
       </a>
-      <a class="card" href="https://getspeakercleaner.com/speaker-test/" rel="noopener">
+
+      <a class="card" href="https://getspeakercleaner.com/speaker-test/">
         <div class="ico">LR</div>
         <h3>Speaker Test</h3>
-        <p>1 kHz beeps on the left, right or both sides. Find a faulty speaker or check your result.</p>
-        <span class="go">Open speaker test</span>
+        <p>Test your left and right audio channels with 1 kHz beeps.</p>
+        <span class="go">Test Your Speaker →</span>
       </a>
-      <a class="card" href="https://getspeakercleaner.com/iphone-speaker-cleaner/" rel="noopener">
+
+      <a class="card" href="https://getspeakercleaner.com/bass-test/">
+        <div class="ico">BASS</div>
+        <h3>Online Bass Test</h3>
+        <p>Explore low-frequency audio and check how your speaker reproduces bass sounds.</p>
+        <span class="go">Try Bass Test →</span>
+      </a>
+
+      <a class="card" href="https://getspeakercleaner.com/iphone-speaker-cleaner/">
         <div class="ico">iOS</div>
         <h3>iPhone Speaker Cleaner</h3>
-        <p>Silent mode, which grille is the speaker, and how to hold your iPhone.</p>
-        <span class="go">Open iPhone guide</span>
+        <p>Learn about iPhone speaker placement, silent mode, and proper cleaning tips.</p>
+        <span class="go">Open iPhone Guide →</span>
       </a>
+
     </div>
   </section>
 
   <section id="how">
-    <h2>How to use a speaker cleaner, step by step</h2>
-    <p class="lead">Two minutes done properly beats ten minutes done wrong.</p>
+    <h2>How to Use a Speaker Cleaner Step by Step</h2>
+    <p class="lead">Follow these simple steps before playing cleaning tones.</p>
+
     <ol class="steps">
-      <li><div><b>Dry the outside first</b><span>Wipe the phone with a dry cloth, especially around the grille and charging port.</span></div></li>
-      <li><div><b>Disconnect headphones and Bluetooth</b><span>Otherwise the tone plays there instead of through your phone speaker.</span></div></li>
-      <li><div><b>Raise the phone volume, keep it away from your ears</b><span>The tool’s slider sets the tone level. Your phone’s volume buttons set the power.</span></div></li>
-      <li><div><b>Hold it speaker-down over a tissue</b><span>Gravity helps droplets fall out of the grille.</span></div></li>
-      <li><div><b>Run a mode, then test</b><span>Start with water mode, wipe the grille, then use the <a href="https://getspeakercleaner.com/speaker-test/" rel="noopener">speaker test</a>. Run up to three rounds before trying dust or deep clean.</span></div></li>
+      <li>
+        <div>
+          <b>Dry the outside first</b>
+          <span>Wipe your phone with a clean, dry cloth, especially around the speaker grille and charging port.</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <b>Disconnect headphones and Bluetooth</b>
+          <span>Make sure the audio plays through your phone's built-in speaker instead of another connected device.</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <b>Start at a comfortable volume</b>
+          <span>Begin at a moderate volume, keep the phone away from your ears, and avoid prolonged maximum-volume playback.</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <b>Position your phone speaker-down</b>
+          <span>Hold your phone with the speaker facing downward over a dry tissue so loosened droplets can fall out.</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          <b>Run a cleaning mode and test the result</b>
+          <span>Start with water mode for fresh splashes. Then try the <a href="https://getspeakercleaner.com/speaker-test/">Speaker Test</a> or <a href="https://getspeakercleaner.com/bass-test/">Bass Test</a> to investigate your audio.</span>
+        </div>
+      </li>
     </ol>
-    <p style="margin-top:18px"><strong>If the phone was fully submerged:</strong> don’t charge it or plug anything into the port until it’s completely dry. That takes at least five hours, and longer in humid weather.</p>
+
+    <p style="margin-top:18px">
+      <strong>Important:</strong> If your phone was fully submerged, do not charge
+      it or connect accessories until it is completely dry. Follow the device
+      manufacturer's water-exposure instructions.
+    </p>
   </section>
 
   <section id="modes">
-    <h2>Which speaker cleaner mode should you use?</h2>
-    <p class="lead">Pick by symptom, not by guesswork. Low pitches move a small speaker through a longer stroke, which can flick droplets out. A higher sweep may loosen light dust.</p>
+    <h2>Which Speaker Tool Should You Use?</h2>
+    <p class="lead">
+      Pick the tool based on your problem instead of guessing.
+    </p>
+
     <div class="tablewrap">
       <table>
-        <thead><tr><th>Mode</th><th>Use it when</th><th>Sound</th><th>Length</th></tr></thead>
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Use it when</th>
+            <th>Sound or function</th>
+            <th>Duration</th>
+          </tr>
+        </thead>
         <tbody>
-          <tr><td><a href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">Water eject</a></td><td>Muffled right after rain, a pool, a sink or a spill</td><td>Steady 165 Hz, adjustable 80–400 Hz</td><td>60 s</td></tr>
-          <tr><td>Dust clean</td><td>Audio faded slowly over weeks, or the phone lives in a pocket or bag</td><td>Sweep, 200–1,500 Hz</td><td>90 s</td></tr>
-          <tr><td>Deep clean</td><td>Water and dust modes helped a little but not enough</td><td>Low pulses at 72/120 Hz plus vibration</td><td>60 s</td></tr>
-          <tr><td><a href="https://getspeakercleaner.com/speaker-test/" rel="noopener">Speaker test</a></td><td>Find a faulty side, or check the result</td><td>1 kHz beeps, left / right / both</td><td>10 s</td></tr>
+          <tr>
+            <td><a href="https://getspeakercleaner.com/water-eject-sound/">Water Eject</a></td>
+            <td>Your speaker sounds muffled after a recent splash.</td>
+            <td>165 Hz starting point, adjustable from 80–400 Hz.</td>
+            <td>60 seconds</td>
+          </tr>
+
+          <tr>
+            <td>Dust Clean</td>
+            <td>Audio has gradually faded or loose dust may be present.</td>
+            <td>Frequency sweep, 200–1,500 Hz.</td>
+            <td>90 seconds</td>
+          </tr>
+
+          <tr>
+            <td>Deep Clean</td>
+            <td>Water and dust modes have not helped enough.</td>
+            <td>72/120 Hz pulses plus vibration.</td>
+            <td>60 seconds</td>
+          </tr>
+
+          <tr>
+            <td><a href="https://getspeakercleaner.com/speaker-test/">Speaker Test</a></td>
+            <td>You want to check your left and right channels.</td>
+            <td>1 kHz audio beeps.</td>
+            <td>10 seconds</td>
+          </tr>
+
+          <tr>
+            <td><a href="https://getspeakercleaner.com/bass-test/">Bass Test</a></td>
+            <td>You want to investigate weak or missing bass.</td>
+            <td>Low-frequency audio testing.</td>
+            <td>As needed</td>
+          </tr>
         </tbody>
       </table>
     </div>
   </section>
 
-  <section id="limits">
-    <h2>When it works, and when it doesn’t</h2>
-    <p class="lead">Sound can help with surface water and light dust. It does nothing for a corroded speaker. Results depend on your phone and how much liquid got in.</p>
-    <div class="trio">
-      <div class="yes"><h3>Usually works</h3><p>Splashes, rain, brief moisture, and light dust from a pocket or bag. Often clears in one 60-second round.</p></div>
-      <div class="part"><h3>Partly works</h3><p>Short submersion. It can clear the grille, but water may be further in. Repeat rounds, then air-dry before charging.</p></div>
-      <div class="no"><h3>Won’t work</h3><p>Salt-water corrosion, a long dunk, a torn diaphragm, or no sound at all. These need a repair shop.</p></div>
+  <section id="bass-test">
+    <h2>Test Your Speaker Bass Online</h2>
+
+    <p class="lead">
+      Is your music missing its deep sound? Do you want to know whether your
+      speaker can reproduce low-frequency audio? Our free Bass Test tool
+      makes it easy to explore your speaker's bass response directly in
+      your browser.
+    </p>
+
+    <div class="bass-feature">
+      <div>
+        <h3>Discover Your Speaker's Bass Response</h3>
+        <p>
+          Use the Bass Test to investigate low-frequency performance on
+          compatible phones, tablets, laptops, and speakers. Play the test
+          at a comfortable volume and listen for changes in the sound.
+        </p>
+        <a class="btn" href="https://getspeakercleaner.com/bass-test/">
+          Start Bass Test →
+        </a>
+      </div>
+
+      <div class="bass-mark" aria-hidden="true">BASS</div>
     </div>
+
+    <h3 style="margin-top:28px">Why Use an Online Bass Test?</h3>
+
+    <ul>
+      <li>Check how your speaker reproduces low-frequency sounds.</li>
+      <li>Investigate weak or missing bass.</li>
+      <li>Compare the audio output of compatible devices.</li>
+      <li>Explore your speaker's sound without installing an app.</li>
+    </ul>
+
+    <p>
+      <strong>Remember:</strong> Bass performance depends on your speaker's
+      physical design. Small phone speakers cannot reproduce deep bass
+      like larger headphones or subwoofers.
+    </p>
+
+    <p>
+      <a href="https://getspeakercleaner.com/bass-test/">
+        Explore the Free Online Bass Test →
+      </a>
+    </p>
+  </section>
+
+  <section id="limits">
+    <h2>When Does Speaker Cleaner Work, and When Doesn't It?</h2>
+    <p class="lead">
+      Sound may help with surface water and loose dust, but it cannot fix
+      every speaker problem. Results depend on your device and the amount
+      of moisture or debris involved.
+    </p>
+
+    <div class="trio">
+      <div class="yes">
+        <h3>May Help</h3>
+        <p>Fresh splashes, rain, brief moisture, and some loose dust around the speaker grille.</p>
+      </div>
+
+      <div class="part">
+        <h3>Limited Results</h3>
+        <p>Short submersion or moisture deeper inside the device. Proper drying is still important.</p>
+      </div>
+
+      <div class="no">
+        <h3>Cannot Fix</h3>
+        <p>Salt-water corrosion, damaged speaker components, torn diaphragms, or severe internal water damage.</p>
+      </div>
+    </div>
+
     <div class="avoid">
-      <strong>Avoid these</strong>
+      <strong>Things to avoid</strong>
       <ul>
-        <li>Using the tool while the phone is charging</li>
-        <li>Heat from a hair dryer, which can push moisture inward</li>
-        <li>Compressed air, pins or needles in the grille</li>
-        <li>Holding the volume at maximum for long sessions</li>
+        <li>Using cleaning tones while your phone is charging.</li>
+        <li>Using a hair dryer or direct heat to dry your phone.</li>
+        <li>Putting pins, needles, or sharp objects inside the speaker grille.</li>
+        <li>Using compressed air to force moisture out.</li>
+        <li>Playing loud tones at maximum volume for extended periods.</li>
+        <li>Playing test tones through earbuds while wearing them.</li>
       </ul>
     </div>
   </section>
 
   <section id="faq">
-    <h2>Questions people ask</h2>
-    <details><summary>What is speaker cleaner sound?</summary><p>An audio tone or sweep played through a speaker to help move light moisture or loose debris. Results vary by device, and sound can’t repair a damaged speaker or remove compacted dirt.</p></details>
-    <details><summary>What frequency removes water from a phone speaker?</summary><p>165 Hz is a common starting point, and you can adjust it between 80 and 400 Hz on the <a href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">water eject sound</a> page.</p></details>
-    <details><summary>How long does it take to get water out?</summary><p>Usually one 60-second round. Run two or three if the phone was fully submerged.</p></details>
-    <details><summary>Does it work on iPhone and Android?</summary><p>Yes, on any phone with a browser and a speaker. See the <a href="https://getspeakercleaner.com/iphone-speaker-cleaner/" rel="noopener">iPhone speaker cleaner guide</a> for device tips.</p></details>
-    <details><summary>Do I need to download an app?</summary><p>No. The speaker cleaner works in your browser, with no app and no account.</p></details>
-    <details><summary>Why does my speaker still sound muffled?</summary><p>The volume may be too low, there may be compacted lint instead of water, or the speaker may be damaged. Try dust mode, then deep clean.</p></details>
-    <details><summary>Is it safe for AirPods and earbuds?</summary><p>Yes, as long as you set the volume with the buds on a table, never in your ears.</p></details>
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+      <summary>What is speaker cleaner sound?</summary>
+      <p>
+        An audio tone or sweep played through a speaker to help move light
+        moisture or loose debris. Results vary by device, and sound cannot
+        repair a damaged speaker or remove compacted dirt.
+      </p>
+    </details>
+
+    <details>
+      <summary>What frequency removes water from a phone speaker?</summary>
+      <p>
+        165 Hz is a common starting point. You can adjust it between
+        80 and 400 Hz using our
+        <a href="https://getspeakercleaner.com/water-eject-sound/">Water Eject Sound tool</a>.
+      </p>
+    </details>
+
+    <details>
+      <summary>How long should I run a speaker cleaner?</summary>
+      <p>
+        Start with one 60-second water-eject session. If necessary,
+        repeat it while keeping the volume at a comfortable level.
+      </p>
+    </details>
+
+    <details>
+      <summary>What is an online Bass Test?</summary>
+      <p>
+        An online Bass Test plays low-frequency audio through your speaker
+        to help you investigate its bass response.
+        Try our <a href="https://getspeakercleaner.com/bass-test/">free Bass Test</a>.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can I test my phone speaker bass online?</summary>
+      <p>
+        Yes. Open our
+        <a href="https://getspeakercleaner.com/bass-test/">Bass Test page</a>
+        to check your device's low-frequency audio response directly
+        in your browser.
+      </p>
+    </details>
+
+    <details>
+      <summary>Does Speaker Cleaner work on iPhone and Android?</summary>
+      <p>
+        The browser-based tools work on compatible devices with a modern
+        browser and speaker. Results may vary by device.
+        See our <a href="https://getspeakercleaner.com/iphone-speaker-cleaner/">iPhone Speaker Cleaner guide</a>.
+      </p>
+    </details>
+
+    <details>
+      <summary>Do I need to download an app?</summary>
+      <p>
+        No. Speaker Cleaner works directly in your browser without
+        installing an app or creating an account.
+      </p>
+    </details>
+
+    <details>
+      <summary>Why does my speaker still sound muffled?</summary>
+      <p>
+        There may be moisture deeper inside the device, compacted debris,
+        software issues, or hardware damage. Try the appropriate tool,
+        and seek professional assistance if the issue continues.
+      </p>
+    </details>
+
+    <details>
+      <summary>Is it safe to use Speaker Cleaner with earbuds?</summary>
+      <p>
+        Use caution. Never play loud cleaning or test tones through earbuds
+        while they are in your ears. Place them on a table and start at a
+        low volume if testing them.
+      </p>
+    </details>
   </section>
+
 </main>
 
 <footer>
   <div class="wrap">
     <div class="cols">
+
       <div>
         <h3>Speaker Cleaner</h3>
-        <p>A free browser tool that uses sound to help clear water and dust from phone, tablet, laptop and earbud speakers.</p>
+        <p>
+          Free browser-based audio tools for cleaning and testing
+          phone, tablet, laptop, and compatible speaker audio.
+        </p>
       </div>
+
       <div>
-        <h3>Tools</h3>
+        <h3>Free Tools</h3>
         <ul>
-          <li><a href="https://getspeakercleaner.com/" rel="noopener">Speaker cleaner</a></li>
-          <li><a href="https://getspeakercleaner.com/water-eject-sound/" rel="noopener">Water eject sound</a></li>
-          <li><a href="https://getspeakercleaner.com/speaker-test/" rel="noopener">Speaker test</a></li>
-          <li><a href="https://getspeakercleaner.com/iphone-speaker-cleaner/" rel="noopener">iPhone speaker cleaner</a></li>
+          <li><a href="https://getspeakercleaner.com/">Speaker Cleaner</a></li>
+          <li><a href="https://getspeakercleaner.com/water-eject-sound/">Water Eject Sound</a></li>
+          <li><a href="https://getspeakercleaner.com/speaker-test/">Speaker Test</a></li>
+          <li><a href="https://getspeakercleaner.com/bass-test/">Bass Test</a></li>
+          <li><a href="https://getspeakercleaner.com/iphone-speaker-cleaner/">iPhone Speaker Cleaner</a></li>
         </ul>
       </div>
+
       <div>
-        <h3>Site</h3>
+        <h3>Website</h3>
         <ul>
-          <li><a href="https://getspeakercleaner.com/about" rel="noopener">About</a></li>
-          <li><a href="https://getspeakercleaner.com/contact" rel="noopener">Contact</a></li>
-          <li><a href="https://getspeakercleaner.com/privacy-policy" rel="noopener">Privacy</a></li>
-          <li><a href="https://getspeakercleaner.com/terms" rel="noopener">Terms</a></li>
-          <li><a href="https://getspeakercleaner.com/disclaimer" rel="noopener">Disclaimer</a></li>
+          <li><a href="https://getspeakercleaner.com/about">About</a></li>
+          <li><a href="https://getspeakercleaner.com/contact">Contact</a></li>
+          <li><a href="https://getspeakercleaner.com/privacy-policy">Privacy Policy</a></li>
+          <li><a href="https://getspeakercleaner.com/terms">Terms</a></li>
+          <li><a href="https://getspeakercleaner.com/disclaimer">Disclaimer</a></li>
         </ul>
       </div>
+
     </div>
-    <small>© 2026 Speaker Cleaner. Audio is generated in your browser, and nothing is uploaded or stored. These tools can’t repair hardware damage.</small>
+
+    <small>
+      © 2026 Speaker Cleaner. Audio is generated in your browser.
+      These tools cannot repair hardware damage.
+    </small>
   </div>
 </footer>
 
 </body>
 </html>
+```
